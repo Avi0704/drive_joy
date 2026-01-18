@@ -1,0 +1,10 @@
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/uninstall.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/joy_control_uninstall.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/joy_control_node.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/test.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/edit_cache.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/rebuild_cache.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/list_install_components.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/install.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/install/local.dir
+/home/nowwalk/Downloads/Drive_joy_ackermann/build/joy_control/CMakeFiles/install/strip.dir

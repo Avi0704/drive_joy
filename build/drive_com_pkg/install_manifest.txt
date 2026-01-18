@@ -1,0 +1,16 @@
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/lib/drive_com_pkg/node1
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/ament_index/resource_index/package_run_dependencies/drive_com_pkg
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/ament_index/resource_index/parent_prefix_path/drive_com_pkg
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/environment/ament_prefix_path.sh
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/environment/ament_prefix_path.dsv
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/environment/path.sh
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/environment/path.dsv
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/local_setup.bash
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/local_setup.sh
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/local_setup.zsh
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/local_setup.dsv
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/package.dsv
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/ament_index/resource_index/packages/drive_com_pkg
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/cmake/drive_com_pkgConfig.cmake
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/cmake/drive_com_pkgConfig-version.cmake
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/drive_com_pkg/share/drive_com_pkg/package.xml

@@ -1,0 +1,16 @@
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/lib/joy_control/joy_control_node
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/ament_index/resource_index/package_run_dependencies/joy_control
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/ament_index/resource_index/parent_prefix_path/joy_control
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/environment/ament_prefix_path.sh
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/environment/ament_prefix_path.dsv
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/environment/path.sh
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/environment/path.dsv
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/local_setup.bash
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/local_setup.sh
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/local_setup.zsh
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/local_setup.dsv
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/package.dsv
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/ament_index/resource_index/packages/joy_control
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/cmake/joy_controlConfig.cmake
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/cmake/joy_controlConfig-version.cmake
+/home/nowwalk/Downloads/Drive_joy_ackermann/install/joy_control/share/joy_control/package.xml

@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/logger_pkg/logger_pkg.egg-info/PKG-INFO
+../../build/logger_pkg/logger_pkg.egg-info/SOURCES.txt
+../../build/logger_pkg/logger_pkg.egg-info/dependency_links.txt
+../../build/logger_pkg/logger_pkg.egg-info/entry_points.txt
+../../build/logger_pkg/logger_pkg.egg-info/requires.txt
+../../build/logger_pkg/logger_pkg.egg-info/top_level.txt
+../../build/logger_pkg/logger_pkg.egg-info/zip-safe
+launch/log_and_bag.launch.py
+logger_pkg/__init__.py
+logger_pkg/logging_node.py
+resource/logger_pkg
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

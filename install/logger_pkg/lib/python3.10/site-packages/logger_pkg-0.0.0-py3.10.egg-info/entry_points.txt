@@ -1,0 +1,3 @@
+[console_scripts]
+logging_node = logger_pkg.logging_node:main
+
